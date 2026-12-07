@@ -1,4 +1,4 @@
-# Adversarial Fine-Tuning with Vulnerable Attention consIstency Regularization (VAIR)
+# VAIR (ICASSP'26 Oral)
 
 - Our main script is provided as _**adv_ft_vair_whisper.py**_, and the detailed experimental setup can be found within _**adv_ft_vair_whisper_tiny_en.yaml**_.
   
